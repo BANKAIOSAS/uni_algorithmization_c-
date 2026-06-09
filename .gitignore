@@ -1,0 +1,21 @@
+# Temporary Visual Studio Files
+.vs/
+*.suo
+*.user
+*.pdb
+
+# Building Files
+cmake-build-*/
+build/
+out/
+*.exe
+*.obj
+*.o
+*.ilk
+*.idb
+*.icph
+
+# IDE Files
+.idea/
+.DS_store
+.vscode/
